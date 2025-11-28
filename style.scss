@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+
+:root {
+    // Background Color
+    --bg-primary: #151515;
+    
+    // Text Color
+    --text-primary: #0064D4;
+
+    // Font Family
+    --family: "Jersey 20", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--family);
+}
+
+main {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+        text-align: center;
+        font-size: clamp(3rem, 5vw, 7rem);
+    }
+}
